@@ -7,9 +7,9 @@ Reference servers · [https://modelcontextprotocol.io](https://modelcontextproto
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Fetch (reference server)](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | Search & Content Extraction | 🏠 Local | 92.6K | 92.5 |
+| [Fetch (reference server)](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | Search & Content Extraction | 🏠 Local | 92.6K | 92.3 |
 
-- [**Fetch (reference server)**](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - The MCP project's reference server for fetching a URL and converting it to markdown. No JavaScript rendering.<br><sub>⭐ 92.6K† (+241 this week) · 🏠 Local · 🆓 Free · `Markdown`</sub>
+- [**Fetch (reference server)**](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - The MCP project's reference server for fetching a URL and converting it to markdown. No JavaScript rendering.<br><sub>⭐ 92.6K† (+247 this week) · 🏠 Local · 🆓 Free · `Markdown`</sub>
 
 <details><summary>Install / connect</summary>
 
