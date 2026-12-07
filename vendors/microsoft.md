@@ -7,9 +7,9 @@ Browser automation framework · [https://playwright.dev](https://playwright.dev)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Local Browser Control | 🏠 Local | 40.6K | 96.2 |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Local Browser Control | 🏠 Local | 40.7K | 96.8 |
 
-- [**Playwright MCP**](https://github.com/microsoft/playwright-mcp) - Drive Chrome, Firefox or WebKit through accessibility snapshots, with 70+ tools for navigation, forms, screenshots and tracing.<br><sub>⭐ 40.6K (+316 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
+- [**Playwright MCP**](https://github.com/microsoft/playwright-mcp) - Drive Chrome, Firefox or WebKit through accessibility snapshots, with 70+ tools for navigation, forms, screenshots and tracing.<br><sub>⭐ 40.7K (+327 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
 
 <details><summary>Install / connect</summary>
 
